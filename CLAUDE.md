@@ -2,6 +2,23 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Git and GitHub
+
+The repo is hosted at **https://github.com/jeffdriscoll/ClaudeCodeTest**.
+
+After every meaningful change, commit and push:
+
+```
+git add <files>
+git commit -m "short description of what changed and why"
+git push
+```
+
+Commit conventions:
+- One logical change per commit — don't bundle unrelated edits
+- Message format: imperative present tense, e.g. `add enemy shield mechanic` not `added shields`
+- Never use `--no-verify` or force-push `main`
+
 ## Running the games
 
 No build step. Open any HTML file directly in a browser:
